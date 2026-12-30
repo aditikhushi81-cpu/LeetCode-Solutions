@@ -423,6 +423,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1248-count-number-of-nice-subarrays](https://github.com/aditikhushi81-cpu/LeetCode-Solutions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1512-number-of-good-pairs](https://github.com/aditikhushi81-cpu/LeetCode-Solutions/tree/master/1512-number-of-good-pairs) |
 | [3700-number-of-zigzag-arrays-ii](https://github.com/aditikhushi81-cpu/LeetCode-Solutions/tree/master/3700-number-of-zigzag-arrays-ii) |
+| [3894-traffic-signal-color](https://github.com/aditikhushi81-cpu/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -488,6 +489,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2053-kth-distinct-string-in-an-array](https://github.com/aditikhushi81-cpu/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/aditikhushi81-cpu/LeetCode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2606-find-the-substring-with-maximum-cost](https://github.com/aditikhushi81-cpu/LeetCode-Solutions/tree/master/2606-find-the-substring-with-maximum-cost) |
+| [3894-traffic-signal-color](https://github.com/aditikhushi81-cpu/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Backtracking
 |  |
 | ------- |
@@ -625,6 +627,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2149-rearrange-array-elements-by-sign](https://github.com/aditikhushi81-cpu/LeetCode-Solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/aditikhushi81-cpu/LeetCode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2326-spiral-matrix-iv](https://github.com/aditikhushi81-cpu/LeetCode-Solutions/tree/master/2326-spiral-matrix-iv) |
+| [3894-traffic-signal-color](https://github.com/aditikhushi81-cpu/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Monotonic Queue
 |  |
 | ------- |
